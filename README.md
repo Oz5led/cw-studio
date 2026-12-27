@@ -29,12 +29,20 @@ SDR-kontrollen kan minimeres, mens lyden fortsætter.
 Forbind eventuelt din egen ChatGPT-konto inde i appen. Lokale øvelser og
 den faste QSO kan bruges uden ChatGPT-konto; ChatGPT kan give ragchew-opfølgninger.
 
-**Nyt i 0.23:** Tysk GUI og indtaling, Ä/Ö/Ü i lyd og kontrol, ß som SS,
+**Nyt i 0.24:** Gennemgåede tyske hjælpe-, status- og fejltekster i alle øvelser.
+Sprogskift opdaterer også allerede viste menuer og beskeder. CW-log, svar,
+navne, score og Koch-fremgang bevares. Tyske tal genkendes også ved indtaling
+under kodeøvelser. Den eksterne KiwiSDR-klient styrer sin egen brugerflade.
+
+**Fra 0.23:** Tysk GUI og indtaling, Ä/Ö/Ü i lyd og kontrol, ß som SS,
 tyske dagsnyheder fra Deutschlandfunk/tagesschau samt private idé-/bugrapporter
 nederst i appen. Mailbekræftelse og nulstilling via mail er endnu ikke tilgængelige.
 Din eksisterende profil og Koch-fremgang bevares ved opdatering.
 
-**Deutsch:** Oben rechts Deutsch wählen, ein CW-Studio-Konto mit Benutzername,
+**Deutsch (0.24):** Oberfläche, Hilfe, Status und Fehlermeldungen wurden geprüft.
+Ein Sprachwechsel aktualisiert auch bestehende Menüs und Meldungen; CW-Texte,
+Rufzeichen, Namen, Wertung und Koch-Fortschritt bleiben unverändert.
+Oben rechts Deutsch wählen, ein CW-Studio-Konto mit Benutzername,
 E-Mail und Passwort anlegen und danach Rufzeichen/Name speichern. RX und TX,
 Koch, 5er-Gruppen, Q-Gruppen, Abkürzungen und deutsche Tagesnachrichten.
 Ä/Ö/Ü bleiben erhalten; ß wird als SS gesendet. Der Gnister-Lehrgang bleibt
