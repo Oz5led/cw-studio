@@ -31,4 +31,10 @@ den faste QSO kan bruges uden konto; ChatGPT kan give ragchew-opfølgninger.
 Projektet er under afprøvning. Beskriv gerne version, øvelsestype og hvad
 der skete, når du melder en fejl. Undlad at vedhæfte loginfiler.
 
+Dette er et distributionsrepo med vejledninger og Arduino-eksempler. Selve
+Windows-appens byggekilde leveres foreløbigt som en særskilt kildekodepakke fra
+ejeren. Arduino-eksemplernes licens står i Arduino/LICENSE.txt. Programmets
+medfølgende komponenter beholder deres egne licenser; ChatGPT-komponenten er
+under en ikke-kommerciel licens.
+
 73 de OZ5LED
