@@ -7,7 +7,7 @@ nyheder. Justér hastighed, tone, lydstyrke og simulerede båndforhold.
 **[Hent den seneste Windows-udgave](https://github.com/Oz5led/cw-studio/releases/latest)**
 
 Pak Windows-ZIP-filen ud, og kør installationsprogrammet. Kræver Windows
-10/11 i 64 bit og Microsoft Edge. Gem dit eget kaldesignal i træneren.
+10/11 i 64 bit og Microsoft Edge. Vælg Dansk eller Deutsch øverst.
 
 RX kræver pc'ens lyd. TX med paddle eller straight key bruger et lille
 Arduino-interface. Det medfølgende eksempel er til Arduino Micro/Leonardo
@@ -17,7 +17,8 @@ Fra udgaven med opdateringsfunktionen kontrollerer appen GitHub ved opstart.
 En nyere, signeret pakke kan hentes i baggrunden og installeres, når
 træneren lukkes. Dine indstillinger og din træningsprogression bevares.
 
-Ved første start skriver du call eller navn og får oplysninger om den faste
+Fra 0.23 opretter du først en CW Studio-konto med brugernavn, mail og password.
+Derefter gemmer du call eller navn og får oplysninger om den faste
 onlinevisning og brugsstatistik til OZ5LED. Der er ingen fravalg i appen.
 Øvelsestyper, antal, træningstid og version deles. CW-tekster, svar, lyd, score
 og ChatGPT-login overføres ikke til onlinetjenesten.
@@ -26,7 +27,21 @@ Lyt også på en dansk KiwiSDR på 3547 kHz CW via modtagerens egen webklient.
 SDR-kontrollen kan minimeres, mens lyden fortsætter.
 
 Forbind eventuelt din egen ChatGPT-konto inde i appen. Lokale øvelser og
-den faste QSO kan bruges uden konto; ChatGPT kan give ragchew-opfølgninger.
+den faste QSO kan bruges uden ChatGPT-konto; ChatGPT kan give ragchew-opfølgninger.
+
+**Nyt i 0.23:** Tysk GUI og indtaling, Ä/Ö/Ü i lyd og kontrol, ß som SS,
+tyske dagsnyheder fra Deutschlandfunk/tagesschau samt private idé-/bugrapporter
+nederst i appen. Mailbekræftelse og nulstilling via mail er endnu ikke tilgængelige.
+Din eksisterende profil og Koch-fremgang bevares ved opdatering.
+
+**Deutsch:** Oben rechts Deutsch wählen, ein CW-Studio-Konto mit Benutzername,
+E-Mail und Passwort anlegen und danach Rufzeichen/Name speichern. RX und TX,
+Koch, 5er-Gruppen, Q-Gruppen, Abkürzungen und deutsche Tagesnachrichten.
+Ä/Ö/Ü bleiben erhalten; ß wird als SS gesendet. Der Gnister-Lehrgang bleibt
+ausdrücklich ein dänischer Kurs. ChatGPT ist optional. E-Mail-Bestätigung und
+Passwort-Reset per Mail sind noch nicht verfügbar.
+
+☕ [CW Studio über GitHub Sponsors unterstützen / Støt udviklingen](https://github.com/sponsors/Oz5led)
 
 Projektet er under afprøvning. Beskriv gerne version, øvelsestype og hvad
 der skete, når du melder en fejl. Undlad at vedhæfte loginfiler.
