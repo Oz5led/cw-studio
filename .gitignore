@@ -1,0 +1,7 @@
+*.pem
+*.key
+.env
+*.exe
+*.zip
+online-profile.json
+preferences.json

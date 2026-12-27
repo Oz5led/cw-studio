@@ -1,0 +1,59 @@
+ARDUINO MICRO - KODE TIL ET USB CW-INTERFACE
+
+CW-Studio-Micro.txt indeholder hele sketchen som almindelig tekst, saa den
+kan kopieres ind i Arduino IDE. Samme indhold findes som en normal .ino-fil
+i CW_Studio_Micro/CW_Studio_Micro.ino.
+
+OPRINDELSE
+Dette er ny eksempel-kode til et kompatibelt interface. Den er ikke udlaest
+fra Lejfs fungerende interface, og det eksisterende interface er ikke
+omprogrammeret. Den oprindelige .ino-kildekode kan ikke genskabes direkte
+ved at kopiere en chips kompilerede firmware. Eksisterende ledningsfoering
+og eventuelle ekstra funktioner er ikke identificeret med denne sketch.
+
+BOARD OG LEDNINGER
+Brug Arduino Micro, ATmega32U4, 5 V / 16 MHz. En Micro er identificeret paa
+den afproevede PC, men COM-nummeret er individuelt og er ikke hardkodet.
+Denne eksempel-kode bruger:
+  D2  -> potentiel-fri prik-kontakt / spids paa 3,5 mm TRS
+  D3  -> potentiel-fri streg-kontakt / ring paa 3,5 mm TRS
+  GND -> faelles / skaerm paa 3,5 mm TRS
+Straight key bruger kun D2 og GND. Modstandene i chippen aktiveres med
+INPUT_PULLUP. Tilslut kun potentialfrie kontakter til disse indgange.
+Hvis et eksisterende interface bruger andre ben, skal PRIK_PIN og
+STREG_PIN tilpasses den faktiske konstruktion foer upload.
+
+Klassisk Nano/Uno med ATmega328P bruger en separat USB-seriel chip og kan
+ikke koere denne sketch som USB-tastatur via deres normale USB-port.
+Andre Nano/Uno-varianter kan vaere anderledes; denne fil er til Micro.
+
+BRUG
+1. Installer Arduino IDE, pakken Arduino AVR Boards og biblioteket Keyboard
+   fra Arduino. Vaelg board Arduino Micro.
+2. Aabn .ino-filen, eller kopier hele TXT-filen ind i en ny sketch.
+3. Kontroller benene, og kompiler med Verify. Upload kun til det board,
+   du oensker at bygge eller bevidst omprogrammere.
+4. Slip begge kontakter ved tilslutning. Efter 50 ms med begge sluppet
+   modtages tryk/slip som venstre og hoejre Ctrl.
+5. Aabn CW Studio eller VBand og vaelg Paddle eller Straight key.
+   CW Studio former selv morse og squeeze. Interfacet sender ingen lyd
+   og laver ingen selvstaendig iambic keyer.
+
+Koden filtrerer kontaktstoed i 3 ms, separat for hver kontakt. Den bevarer
+samtidige tryk og frigiver kun den kontakt, som er sluppet. Slip og nyt tryk
+foelger samme filter. Den valgte sendehastighed styres i PC-programmet.
+
+VERIFIKATION
+Kompilering er forsoegt med Arduino CLI 1.5.0 og Arduino AVR Boards 1.8.8,
+men den installerede AVR-compiler kunne ikke starte paa grund af en Windows
+DLL-fejl. Der paastaas derfor ikke en bestaaet kompilerings- eller hardwaretest
+af denne sketch. Brug Verify i Arduino IDE foer upload paa egen maskine.
+Der er ikke uploadet firmware eller udfoert en ny fysisk noegletest.
+Se den separate MIT-licens; den gaelder kun dette Arduino-eksempel.
+Biblioteket Keyboard installeres separat og har sin egen licens.
+
+KILDER TIL HARDWARE OG USB-PROTOKOL
+https://docs.arduino.cc/hardware/micro/
+https://docs.arduino.cc/language-reference/en/functions/usb/Keyboard/
+https://docs.arduino.cc/language-reference/en/functions/usb/Keyboard/keyboardModifiers/
+https://hamradio.solutions/vband/
