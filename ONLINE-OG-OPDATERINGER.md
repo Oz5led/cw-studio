@@ -65,6 +65,10 @@ opdateringsfunktionen manuelt én gang.
 
 ## Sådan udgiver ejeren en opdatering
 
+Bemærk til ejeren: Byggetrinene nedenfor bruger den særskilte kildekodepakke.
+Dette distributionsrepo indeholder ikke appens src/, client/ eller byggescripts.
+
+
 Ændringer i en chat er ikke i sig selv en udgivelse. Først ændres koden og
 versionsnummeret, derefter bygges og testes installationspakken.
 
