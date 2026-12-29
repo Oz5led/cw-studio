@@ -1,63 +1,58 @@
 # CW Studio · OZ0AI
 
-CW-træning til Windows med fokus på både modtagelse (RX) og sending (TX).
-Træn QSO og ragchew, Koch, femtegnsgrupper, Q-grupper, forkortelser og korte
-nyheder. Justér hastighed, tone, lydstyrke og simulerede båndforhold.
+CW-træning til **modtagelse (RX) og sending (TX)** på Windows og som webtest.
 
-**[Hent den seneste Windows-udgave](https://github.com/Oz5led/cw-studio/releases/latest)**
+## Nyeste testudgave: 0.25-dev.14
 
-Pak Windows-ZIP-filen ud, og kør installationsprogrammet. Kræver Windows
-10/11 i 64 bit og Microsoft Edge. Vælg Dansk eller Deutsch øverst.
+**[Hent Windows-testen 0.25-dev.14](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.14)** · [Stabil Windows 0.24](https://github.com/Oz5led/cw-studio/releases/tag/v0.24)
 
-RX kræver pc'ens lyd. TX med paddle eller straight key bruger et lille
-Arduino-interface. Det medfølgende eksempel er til Arduino Micro/Leonardo
-med USB-tastatur; forbindelsen skal passe til dit konkrete interface.
+Den nye udgave er en **separat hybridtest**, ikke en automatisk opgradering af 0.24.
 
-Fra udgaven med opdateringsfunktionen kontrollerer appen GitHub ved opstart.
-En nyere, signeret pakke kan hentes i baggrunden og installeres, når
-træneren lukkes. Dine indstillinger og din træningsprogression bevares.
+1. Hent **CW-Studio-0.25-dev.14-Windows-test.zip** på udgivelsessiden.
+2. Pak hele filen ud, og luk den almindelige CW Studio.
+3. Start **app/CW-Studio.exe**. Kræver Windows 10/11, 64 bit, Microsoft Edge og en bekræftet CW Studio-testkonto.
 
-Fra 0.23 opretter du først en CW Studio-konto med brugernavn, mail og password.
-Derefter gemmer du call eller navn og får oplysninger om den faste
-onlinevisning og brugsstatistik til OZ5LED. Der er ingen fravalg i appen.
-Øvelsestyper, antal, træningstid og version deles. CW-tekster, svar, lyd, score
-og ChatGPT-login overføres ikke til onlinetjenesten.
+Vælg Dansk, Deutsch, English, Español, Français, Italiano eller Português øverst. Den [beskyttede webtest](https://cw-studio-test-oz5led.vercel.app/) bruger samme konto og synkronisering. Kontotilmelding og mails er under afprøvning. Du skal ikke købe Vercel eller indtaste betalingskort for at træne.
 
-Lyt også på en dansk KiwiSDR på 3547 kHz CW via modtagerens egen webklient.
-SDR-kontrollen kan minimeres, mens lyden fortsætter.
+## Træning
 
-Forbind eventuelt din egen ChatGPT-konto inde i appen. Lokale øvelser og
-den faste QSO kan bruges uden ChatGPT-konto; ChatGPT kan give ragchew-opfølgninger.
+- QSO og ragchew med faste lokale scenarier og tilfældige stationer fra 18 lande.
+- Koch, 5-tegnsgrupper, Q-grupper, forkortelser, afskrivning og sprogspecifikke nyheder.
+- Op til 40 WPM i RX/TX, valgfri tegn/minut-visning, tone og lydstyrke.
+- Skærmpaddle/straight key og piletaster på PC; Arduino/VBand og iambic keying bevares.
+- Simuleret QRM/QRN/QSB, lys/mørk tilstand, editor, score, progression og tekstbaseret hjælp.
+- Konto, offline-resultatkø og synkronisering af indstillinger, træningsresultater og Koch-fremgang.
+- Ti internationale HTTPS-SDR-modtagere. Nogle kræver manuel frekvensindstilling.
+- Idéer/fejlrapporter i appen og et samlet, beskyttet ejerpanel.
 
-**Nyt i 0.24:** Gennemgåede tyske hjælpe-, status- og fejltekster i alle øvelser.
-Sprogskift opdaterer også allerede viste menuer og beskeder. CW-log, svar,
-navne, score og Koch-fremgang bevares. Tyske tal genkendes også ved indtaling
-under kodeøvelser. Den eksterne KiwiSDR-klient styrer sin egen brugerflade.
+RX kræver lyd. TX kan nu trænes med skærmknapper eller tastatur uden ekstra hardware. Til egen fysisk paddle/straight key bruges et passende Arduino/VBand-interface. Arduino Micro/Leonardo-eksemplet følger med; forbindelsen skal passe til dit konkrete interface.
 
-**Fra 0.23:** Tysk GUI og indtaling, Ä/Ö/Ü i lyd og kontrol, ß som SS,
-tyske dagsnyheder fra Deutschlandfunk/tagesschau samt private idé-/bugrapporter
-nederst i appen. Mailbekræftelse og nulstilling via mail er endnu ikke tilgængelige.
-Din eksisterende profil og Koch-fremgang bevares ved opdatering.
+**Hybridtesten bruger lokal træning uden AI.** Den har ingen fælles API-nøgle og ingen AI-omkostninger. ChatGPT-integrationen i den tidligere 0.24 er separat og følger ikke med denne test.
 
-**Deutsch (0.24):** Oberfläche, Hilfe, Status und Fehlermeldungen wurden geprüft.
-Ein Sprachwechsel aktualisiert auch bestehende Menüs und Meldungen; CW-Texte,
-Rufzeichen, Namen, Wertung und Koch-Fortschritt bleiben unverändert.
-Oben rechts Deutsch wählen, ein CW-Studio-Konto mit Benutzername,
-E-Mail und Passwort anlegen und danach Rufzeichen/Name speichern. RX und TX,
-Koch, 5er-Gruppen, Q-Gruppen, Abkürzungen und deutsche Tagesnachrichten.
-Ä/Ö/Ü bleiben erhalten; ß wird als SS gesendet. Der Gnister-Lehrgang bleibt
-ausdrücklich ein dänischer Kurs. ChatGPT ist optional. E-Mail-Bestätigung und
-Passwort-Reset per Mail sind noch nicht verfügbar.
+## Data og opdateringer
 
-☕ [CW Studio über GitHub Sponsors unterstützen / Støt udviklingen](https://github.com/sponsors/Oz5led)
+Data fra 0.24 bevares separat og importeres ikke automatisk. Testpakken erstatter ikke den installerede 0.24 og har ikke sin egen automatiske opdatering. 0.24 beholder sin signerede GitHub-opdateringskanal; en automatisk overgang kræver først en testet dataflytning.
 
-Projektet er under afprøvning. Beskriv gerne version, øvelsestype og hvad
-der skete, når du melder en fejl. Undlad at vedhæfte loginfiler.
+Call/navn vises online efter profilaktivering. Mail og træningsstatistik er kun synlige for brugeren og den autoriserede ejer. Hardwareindstillinger er lokale for hver enhed. Se [online og opdateringer](ONLINE-OG-OPDATERINGER.md) og [versionshistorikken](RELEASE-NOTES.md).
 
-Dette er et distributionsrepo med vejledninger og Arduino-eksempler. Selve
-Windows-appens byggekilde leveres foreløbigt som en særskilt kildekodepakke fra
-ejeren. Arduino-eksemplernes licens står i Arduino/LICENSE.txt. Programmets
-medfølgende komponenter beholder deres egne licenser; ChatGPT-komponenten er
-under en ikke-kommerciel licens.
+## English – preview
+
+Download the **0.25-dev.14 Windows test ZIP**, extract the entire archive and run **app/CW-Studio.exe**. Close the regular CW Studio first. A confirmed CW Studio test account is required; email registration remains under preparation.
+
+Seven interface languages, local RX/TX, Koch and group practice, 40 WPM, on-screen straight key/paddle, keyboard arrows, worldwide QSO identities, sync and offline results. Physical keys use a suitable Arduino/VBand interface. The preview uses no AI, keeps 0.24 data separate and does not replace or auto-update the stable installation.
+
+## Feedback og støtte
+
+Meld idéer og fejl i appen. Beskriv version, øvelsestype og hvad der skete. Undlad loginfiler, adgangskoder og API-nøgler.
+
+☕ [Støt CW Studio / Support CW Studio via GitHub Sponsors](https://github.com/sponsors/Oz5led)
+
+## Distribution og kildekode
+
+Dette er et **distributionsrepo** med vejledninger, funding-konfiguration og Arduino-eksempler. Appens fulde udviklingsprojekt, Git-historik, database-migrationer, private nøgler og brugerdata opbevares privat og uploades ikke hertil. Ingen open source-licens for selve appen er tildelt her.
+
+GitHubs automatiske **Source code (zip/tar.gz)** indeholder kun dette distributionsrepo, ikke appens udviklingsprojekt. JavaScript i webappen og den kørbare brugerpakke kan dog teknisk inspiceres; dette giver ikke fuld beskyttelse mod kopiering.
+
+Arduino-eksemplerne har deres egen licens i [Arduino/LICENSE.txt](Arduino/LICENSE.txt). Tredjepartskomponenter beholder deres respektive licenser. Dette repo indeholder ikke private signeringsnøgler.
 
 73 de OZ5LED

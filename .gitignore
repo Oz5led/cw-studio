@@ -1,7 +1,24 @@
+# Distribution repository only. New root paths are ignored by default.
+/*
+!/.gitignore
+!/README.md
+!/RELEASE-NOTES.md
+!/ONLINE-OG-OPDATERINGER.md
+!/KIWI-LYTNING.md
+!/.github/
+/.github/*
+!/.github/FUNDING.yml
+!/Arduino/
+# Development code, private archives and keys belong in the private project.
 *.pem
 *.key
-.env
-*.exe
+*.pfx
+*.bundle
 *.zip
-online-profile.json
+*.exe
+*.map
+.env
+.env.*
 preferences.json
+desktop-account.json
+online-profile.json
