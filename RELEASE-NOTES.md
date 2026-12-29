@@ -1,5 +1,15 @@
 # Versionshistorik
 
+## 0.25-dev.15 – versioner og synkronisering
+
+- Samme version og fælles kodeidentitet for web- og Windows-testen, med kontrol af at begge bruger samme Supabase-database.
+- Downloadknap i webappen og versionskontrol i ejerpanelet.
+- Synlig synkroniseringsstatus, tidspunkt og Synkroniser nu; modtagelse kontrolleres normalt hvert 15. sekund og ved fokus/start.
+- Uændrede gamle skærmværdier overskriver ikke nyere indstillinger fra en anden enhed.
+- En indstillingskonflikt blokerer ikke større køer af offline-resultater. Genstart og tabt kvittering giver ingen dubletter.
+- Lytterprofiler uden call bevarer navn, land og sprog.
+- 454 regressionstest og opstartskontrol af den faktiske Windows-pakke består. PostgreSQL, separate browserlagre og Windows-filopbevaring indgår i synkroniseringstesten. Ingen ny fysisk mobil-/Arduino-test.
+
 ## 0.25-dev.14 – international hybridtest – 29. december 2026
 
 **[Download og fulde noter](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.14)**
