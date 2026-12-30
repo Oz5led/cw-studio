@@ -2,19 +2,21 @@
 
 CW-træning til **modtagelse (RX) og sending (TX)** på Windows og som webtest.
 
-## Nyeste testudgave: 0.25-dev.15
+## Nyeste testudgave: 0.25-dev.16
 
-**[Hent Windows-testen 0.25-dev.15](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.15)** · [Stabil Windows 0.24](https://github.com/Oz5led/cw-studio/releases/tag/v0.24)
+**[Hent Windows-testen 0.25-dev.16](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.16)** · [Stabil Windows 0.24](https://github.com/Oz5led/cw-studio/releases/tag/v0.24)
 
 Den nye udgave er en **separat hybridtest**, ikke en automatisk opgradering af 0.24.
 
-1. Hent **CW-Studio-0.25-dev.15-Windows-test.zip** på udgivelsessiden.
+1. Hent **CW-Studio-0.25-dev.16-Windows-test.zip** på udgivelsessiden.
 2. Pak hele filen ud, og luk den almindelige CW Studio.
 3. Start **app/CW-Studio.exe**. Kræver Windows 10/11, 64 bit, Microsoft Edge og en bekræftet CW Studio-testkonto.
 
 Vælg Dansk, Deutsch, English, Español, Français, Italiano eller Português øverst. Den [beskyttede webtest](https://cw-studio-test-oz5led.vercel.app/) bruger samme konto og synkronisering. Kontotilmelding og mails er under afprøvning. Du skal ikke købe Vercel eller indtaste betalingskort for at træne.
 
-**Nyt i dev.15:** Styrket synkronisering, genforsøg uden dubletter, synlig status og Synkroniser nu. Lytterprofiler uden call bevares ved genåbning. Downloadknappen i webappen følger samme hybridversion som Windows-pakken. Se [versioner og synkronisering](VERSIONS-OG-SYNKRONISERING.md).
+**Nyt i dev.16:** Engangskoder til mailbekræftelse og nulstilling med brugerflade og mailtekster på alle syv sprog. Koden kan bruges i en anden browser eller på en anden enhed. Windows åbner mailforløbet på hjemmesiden. 477 regressionstest og Windows-opstartskontrollen består.
+
+**Bevaret fra dev.15:** Styrket synkronisering, genforsøg uden dubletter, synlig status og Synkroniser nu. Lytterprofiler uden call bevares ved genåbning. Downloadknappen i webappen følger samme hybridversion som Windows-pakken. Se [versioner og synkronisering](VERSIONS-OG-SYNKRONISERING.md).
 
 ## Træning
 
@@ -39,7 +41,7 @@ Call/navn vises online efter profilaktivering. Mail og træningsstatistik er kun
 
 ## English – preview
 
-Download the **0.25-dev.15 Windows test ZIP**, extract the entire archive and run **app/CW-Studio.exe**. Close the regular CW Studio first. A confirmed CW Studio test account is required; email registration remains under preparation.
+Download the **0.25-dev.16 Windows test ZIP**, extract the entire archive and run **app/CW-Studio.exe**. Close the regular CW Studio first. A confirmed CW Studio test account is required; email-code confirmation and password reset are being tested with Brevo.
 
 Seven interface languages, local RX/TX, Koch and group practice, 40 WPM, on-screen straight key/paddle, keyboard arrows, worldwide QSO identities, sync and offline results. Physical keys use a suitable Arduino/VBand interface. The preview uses no AI, keeps 0.24 data separate and does not replace or auto-update the stable installation.
 

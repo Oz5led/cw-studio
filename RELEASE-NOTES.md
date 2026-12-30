@@ -1,5 +1,13 @@
 # Versionshistorik
 
+## 0.25-dev.16 – mailkoder – 30. december 2026
+
+- Engangskoder til bekræftelse af mailadresse og nulstilling. Ny kodedialog og vejledning på alle syv sprog.
+- Koder indtastes direkte i appen; de kan bruges i en anden browser eller på en anden enhed. Gamle maillinks understøttes fortsat.
+- Web og Windows bruger samme konto, version, database og fælles kodeidentitet. Windows åbner mailforløbet på hjemmesiden.
+- 477 regressionstest og opstartskontrol af den faktiske Windows-pakke består. Ny mobilvisning er kontrolleret i mørkt og lyst tema.
+- Træningsfunktioner, CW-timing og synkronisering er bevaret. Ingen fælles AI-nøgle eller ny betalingsordning.
+
 ## 0.25-dev.15 – versioner og synkronisering
 
 - Samme version og fælles kodeidentitet for web- og Windows-testen, med kontrol af at begge bruger samme Supabase-database.

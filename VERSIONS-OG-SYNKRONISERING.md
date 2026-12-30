@@ -1,6 +1,6 @@
 # Versioner og fælles brugerdata
 
-Aktuel hybridversion: **0.25-dev.15**. [Hent Windows-testen](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.15) · [Webtest](https://cw-studio-test-oz5led.vercel.app/).
+Aktuel hybridversion: **0.25-dev.16**. [Hent Windows-testen](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.16) · [Webtest](https://cw-studio-test-oz5led.vercel.app/).
 
 Begge bygger på samme CW-kerne, samme versionsnummer og samme Supabase-projekt. RELEASE.json indeholder den godkendte versions metadata og Windows-pakkens størrelse og kontrolsum. Ejerpanelet kontrollerer online- og GitHub-versionen. Et fælles bygge-/kontrolforløb stopper ved forskellig version, kodeidentitet, database eller Windows-pakke. Remote publicering håndteres fortsat som en kontrolleret udgivelse; dette er ikke en ny ubemandet CI-tjeneste.
 
@@ -13,3 +13,6 @@ Uden internet gemmes resultater lokalt og genforsøges senere. Øjeblikkelig lig
 Webfiler hostes hos Vercel. Fælles konto-/træningsdata ligger i Supabase i EU med kontoadskilt adgang. Browseren har en lokal offlinekopi i IndexedDB; Windows bruger lokal filopbevaring og DPAPI-beskyttet login. Appens fulde udviklingskildekode og Git-historik opbevares privat og er ikke del af dette distributionsrepo.
 
 Den gamle stabile 0.24 er en separat legacy-kanal og migreres ikke automatisk til den nye konto-/datalagring. Hybridtesten bruger lokal træning uden AI. Kontotilmelding/mail er fortsat under afprøvning, og webtesten er adgangsbeskyttet. Der er ikke bestilt et betalt abonnement til testbrugeren.
+
+
+Fra dev.16 understøttes engangskoder fra mailen til bekræftelse og nulstilling. Indtast mailadresse og kode i appen; koden sendes ikke i webadressen eller som træningsdata. Windows åbner kontoforløbet på hjemmesiden. Brug samme konto bagefter.
