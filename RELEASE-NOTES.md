@@ -1,5 +1,14 @@
 # Versionshistorik
 
+## 0.25-dev.19 – polsk, japansk og ejerfunktioner – 31. december 2026
+
+- Ni brugerfladesprog; polsk og japansk hjælp og lokale øvelser. Japansk anvender international CW/romaji, ikke Wabun. Polske diakritiske tegn omsættes til latinske CW-bogstaver.
+- Dagsnyheder fra RMF24 og NHK med kildeangivelse. Japansk romaji dannes med lokal ordbog uden AI. Egennavne kan have flere læsninger.
+- Ejerpanel: vælg medlem på call/navn/mail, tildel gratis Pro til en udløbsdato eller udtrykkeligt permanent, og bekræft sletning af medlemmer og rapporter. Ejer-/administratorkonti og åbne betalinger er beskyttet.
+- Alle funktioner er fortsat gratis i Beta. Stripe er kun i test; ingen livebetaling er aktiveret. Udviklingskilde og Git-historik forbliver private.
+- 512 regressionstest og opstartskontrol af den faktiske Windows-pakke består. De nye sprog, nyheds-API'er, adminformularer og afbrudte slettebekræftelser er kontrolleret live. Ingen rigtig konto eller rapport er slettet.
+- Web- og Windows-pakken er kontrolleret mod den offentliggjorte GitHub-udgivelse med samme version, fælles kodeidentitet og filkontrolsum. Hybridopdateringer er manuelle; 0.24 bevares separat.
+
 ## 0.25-dev.16 – mailkoder – 30. december 2026
 
 - Engangskoder til bekræftelse af mailadresse og nulstilling. Ny kodedialog og vejledning på alle syv sprog.
