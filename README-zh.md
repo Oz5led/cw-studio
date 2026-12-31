@@ -1,6 +1,6 @@
 # CW Start · 简体中文
 
-[在线训练器](https://cw-studio-test-oz5led.vercel.app/) · [Windows 测试版 0.25-dev.20](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.20) · [其他语言说明](README.md)
+[在线训练器](https://cw-studio-test-oz5led.vercel.app/) · [Windows 测试版 0.25-dev.21](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.21) · [其他语言说明](README.md)
 
 CW Start 提供摩尔斯码接收（RX）与发送（TX）练习。目前是免费 Beta，不启用真实收费。
 
@@ -37,7 +37,7 @@ Windows：下载完整 ZIP 并全部解压，运行 **app/CW-Studio.exe**。需�
 
 ## 测试与软件许可
 
-此版本通过 520 项回归测试和实际 Windows 包启动检查。中文界面、帮助和移动端明暗主题已在浏览器检查。未进行独立母语者审核、真实麦克风/硬件复测或中国大陆连通性测试。
+此版本通过 521 项回归测试和实际 Windows 包启动检查。中文界面、帮助和移动端明暗主题已在浏览器检查。未进行独立母语者审核、真实麦克风/硬件复测或中国大陆连通性测试。
 
 此仓库只提供安装包、说明和另行许可的 Arduino 示例。应用开发源代码和私人 Git 历史不公开；GitHub 自动生成的 Source code 压缩包仅含本仓库的说明。第三方组件许可随软件附带。
 
