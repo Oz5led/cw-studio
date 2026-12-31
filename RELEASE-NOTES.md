@@ -1,5 +1,12 @@
 # Versionshistorik
 
+## 0.25-dev.21 – kinesisk kvalitetskontrol – 31. december 2026
+
+- Retter kinesiske konto-, synkroniserings- og prisbeskeder, når browserens HTML-sprog er zh-Hans. Redigeringsknappen har nu kinesisk tekst.
+- Opdateringssiden viser alle ti sprog og CW Start-navnet; kinesiske sprogkoder fra både browser og opdateringslink genkendes.
+- 521 regressionstest og opstartskontrol af den faktiske Windows-pakke består. Samme offentliggjorte kodeidentitet og Windows-kontrolsum er verificeret mod web og GitHub.
+- Alle kinesiske funktioner fra dev.20 og eksisterende træningsdata bevares. Gratis Beta, testbetaling og manuel hybridopdatering fortsætter.
+
 ## 0.25-dev.20 – kinesisk og pinyin – 31. december 2026
 
 - Ti sprog, nu med forenklet kinesisk brugerflade, konto, hjælp, nyheder og lokale øvelser. Kinesisk træning bruger almindelig international CW med mandarin-pinyin uden toner; ü skrives V.
