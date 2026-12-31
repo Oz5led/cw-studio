@@ -2,19 +2,19 @@
 
 CW-træning til **modtagelse (RX) og sending (TX)** på Windows og som webtest.
 
-## Nyeste testudgave: 0.25-dev.20
+## Nyeste testudgave: 0.25-dev.21
 
-**[Hent Windows-testen 0.25-dev.20](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.20)** · [Stabil Windows 0.24](https://github.com/Oz5led/cw-studio/releases/tag/v0.24)
+**[Hent Windows-testen 0.25-dev.21](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.21)** · [Stabil Windows 0.24](https://github.com/Oz5led/cw-studio/releases/tag/v0.24)
 
 Den nye udgave er en **separat hybridtest**, ikke en automatisk opgradering af 0.24.
 
-1. Hent **CW-Studio-0.25-dev.20-Windows-test.zip** på udgivelsessiden.
+1. Hent **CW-Studio-0.25-dev.21-Windows-test.zip** på udgivelsessiden.
 2. Pak hele filen ud, og luk den almindelige CW Start.
 3. Start **app/CW-Studio.exe**. Kræver Windows 10/11, 64 bit, Microsoft Edge og en bekræftet CW Start-testkonto.
 
 Vælg Dansk, Deutsch, English, Español, Français, Italiano, Português, Polski, 日本語 eller 中文（简体） øverst. Den [beskyttede webtest](https://cw-studio-test-oz5led.vercel.app/) bruger samme konto og synkronisering. Kontotilmelding og mails er under afprøvning. Du skal ikke købe Vercel eller indtaste betalingskort for at træne.
 
-**Nyt i dev.20:** Forenklet kinesisk brugerflade og hjælp, originale mandarinøvelser samt nyheder fra 中新网 i kontekstbaseret pinyin. International CW bruger pinyin uden toner; ü skrives V. Kinesiske talegenkendelsesresultater kan omsættes til redigerbar pinyin. Bekræftelses- og nulstillingsmails er opdateret til ti sprog. 520 regressionstest, Windows-opstart og kontrol af kinesisk i mørk/lys mobilvisning er bestået. Ingen uafhængig modersmålsvurdering eller adgangstest fra Fastlandskina er udført. Alle funktioner er fortsat gratis i Beta; livebetaling er spærret.
+**Nyt i dev.21:** Forenklet kinesisk brugerflade og hjælp, originale mandarinøvelser samt nyheder fra 中新网 i kontekstbaseret pinyin. International CW bruger pinyin uden toner; ü skrives V. Kinesiske talegenkendelsesresultater kan omsættes til redigerbar pinyin. Bekræftelses- og nulstillingsmails er opdateret til ti sprog. 521 regressionstest, Windows-opstart og kontrol af kinesisk i mørk/lys mobilvisning er bestået. Kinesiske konto-/synkroniseringsbeskeder og opdateringssiden følger nu også browserens sprogkode. Ingen uafhængig modersmålsvurdering eller adgangstest fra Fastlandskina er udført. Alle funktioner er fortsat gratis i Beta; livebetaling er spærret.
 
 **Bevaret fra dev.19:** Polsk og japansk, Pro-tildeling med udløbsdato og bekræftet sletning af medlemmer/rapporter. Adminadgang, beskyttelse af ejerkonti og eksisterende træningsdata er bevaret.
 
@@ -45,7 +45,7 @@ Call/navn vises online efter profilaktivering. Mail og træningsstatistik er kun
 
 ## English – preview
 
-Download the **0.25-dev.20 Windows test ZIP**, extract the entire archive and run **app/CW-Studio.exe**. Close the regular CW Start first. A confirmed CW Start test account is required; email-code confirmation and password reset are being tested with Brevo.
+Download the **0.25-dev.21 Windows test ZIP**, extract the entire archive and run **app/CW-Studio.exe**. Close the regular CW Start first. A confirmed CW Start test account is required; email-code confirmation and password reset are being tested with Brevo.
 
 Ten interface languages, including Polish, Japanese (international CW/romaji) and Simplified Chinese (Mandarin pinyin), local RX/TX, Koch and group practice, 40 WPM, on-screen straight key/paddle, keyboard arrows, worldwide QSO identities, sync and offline results. Physical keys use a suitable Arduino/VBand interface. The preview uses no AI, keeps 0.24 data separate and does not replace or auto-update the stable installation.
 
