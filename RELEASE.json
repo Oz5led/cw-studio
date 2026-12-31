@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "0.25-dev.19",
+  "version": "0.25-dev.20",
   "channel": "preview",
   "repository": "Oz5led/cw-studio",
-  "tag": "v0.25-dev.19",
-  "windowsAsset": "CW-Studio-0.25-dev.19-Windows-test.zip",
+  "tag": "v0.25-dev.20",
+  "windowsAsset": "CW-Studio-0.25-dev.20-Windows-test.zip",
   "webOrigin": "https://cw-studio-test-oz5led.vercel.app",
-  "sharedSourceSha256": "74d9861666bff0b0e01f8bdf3aff89a5520a66c3b621fbb9eb9fa99298efbefd",
+  "sharedSourceSha256": "b5cb32551fa58918663f83e86e11504d11e8785d1ee40cec85fd571e0a00fb5c",
   "syncSchema": 1,
   "backendOrigin": "https://vosxpyigkwqcikfjipvb.supabase.co",
-  "windowsBytes": 51176382,
-  "windowsSha256": "693f156475518bd72d7633ab9891eab26c90cab75687485dd2ab2a2faa5beaed"
+  "windowsBytes": 51508459,
+  "windowsSha256": "d9f6d808aa1913027a0f0af3718f960e858eeeef93e8544e828317bb94e3c784"
 }
