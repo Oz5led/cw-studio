@@ -1,5 +1,15 @@
 # Versionshistorik
 
+## 0.25-dev.20 – kinesisk og pinyin – 31. december 2026
+
+- Ti sprog, nu med forenklet kinesisk brugerflade, konto, hjælp, nyheder og lokale øvelser. Kinesisk træning bruger almindelig international CW med mandarin-pinyin uden toner; ü skrives V.
+- Lokalt ordbogsbaseret pinyin med kontekstafhængige udtaler. Ukendte skrifttegn i nyheder springes over; egennavne og homofoner kan fortsat være tvetydige. Ingen AI-omkostninger.
+- Korte nyhedstitler fra 中新网 med kildeangivelse og Asia/Shanghai-dato. Andre sprogs tidsregler og eksisterende CW-protokoller bevares.
+- Kinesisk talegenkendelsestekst kan omsættes til redigerbar pinyin. Selve browserens talegenkendelse kan kræve internet og mikrofontilladelse.
+- Bekræftelses- og nulstillingsmails på alle ti sprog er installeret og genåbnet til kontrol. Emnelinjer for kinesisk, polsk og japansk bruger kort engelsk tekst pga. udbyderens bytegrænse.
+- 520 regressionstest og faktisk Windows-opstart er bestået. Webnyheder og kinesisk hjælp er kontrolleret live; mobilvisning er kontrolleret i lyst/mørkt tema. Uafhængig modersmålsvurdering, fysisk mikrofontest og adgang fra Fastlandskina er ikke udført.
+- Web/Windows/GitHub-paritet er kontrolleret mod faktisk version, fælles kodeidentitet og filkontrolsum. Gratis Beta og manuel hybridopdatering fortsætter. Ingen konti eller rapporter er slettet.
+
 ## 0.25-dev.19 – polsk, japansk og ejerfunktioner – 31. december 2026
 
 - Ni brugerfladesprog; polsk og japansk hjælp og lokale øvelser. Japansk anvender international CW/romaji, ikke Wabun. Polske diakritiske tegn omsættes til latinske CW-bogstaver.
