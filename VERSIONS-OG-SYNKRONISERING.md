@@ -1,6 +1,6 @@
 # Versioner og fælles brugerdata
 
-Aktuel hybridversion: **0.25-dev.21**. [Hent Windows-testen](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.21) · [Webtest](https://cw-studio-test-oz5led.vercel.app/).
+Aktuel hybridversion: **0.25-dev.22**. [Hent Windows-testen](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.22) · [Webtest](https://cw-studio-test-oz5led.vercel.app/).
 
 Begge bygger på samme CW-kerne, samme versionsnummer og samme Supabase-projekt. RELEASE.json indeholder den godkendte versions metadata og Windows-pakkens størrelse og kontrolsum. Ejerpanelet kontrollerer online- og GitHub-versionen. Et fælles bygge-/kontrolforløb stopper ved forskellig version, kodeidentitet, database eller Windows-pakke. Remote publicering håndteres fortsat som en kontrolleret udgivelse; dette er ikke en ny ubemandet CI-tjeneste.
 
