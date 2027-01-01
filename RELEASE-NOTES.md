@@ -1,5 +1,13 @@
 # Versionshistorik
 
+## 0.25-dev.22 – tydeligere CW og kompakt træningspanel – 1. januar 2027
+
+- Hverdagsbånd har cirka en tredjedel mindre baggrundsstøj (målt 3,1–3,5 dB), med samme CW-niveau, timing og lette fading. Rent signal, Aurora og Contest er uændrede.
+- Valgt øvelse vises som en kompakt markering ved siden af øvelse og varighed på stor skærm; lange navne ombrydes på mobil.
+- Sprogmenuens lille mobiloverløb er rettet. Hjælpetekst er tydeligere i lyst tema. Den eksisterende panelrækkefølge og designretning er bevaret.
+- 522 regressionstest og Windows-opstart består. Alle ti sprog er kontrolleret ved mobil- og tabletbredde uden vandret rulning.
+- Udgivet web/Windows/GitHub-paritet er kontrolleret. Gratis Beta, Stripe-test og manuel hybridopdatering fortsætter.
+
 ## 0.25-dev.21 – kinesisk kvalitetskontrol – 31. december 2026
 
 - Retter kinesiske konto-, synkroniserings- og prisbeskeder, når browserens HTML-sprog er zh-Hans. Redigeringsknappen har nu kinesisk tekst.
