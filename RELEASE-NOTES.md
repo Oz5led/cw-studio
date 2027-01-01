@@ -1,5 +1,14 @@
 # Versionshistorik
 
+## 0.25-dev.23 – roligere bånd og justerbar Contest – 1. januar 2027
+
+- Kaffeikon og henvisninger til det er fjernet fra træneren. GitHubs fundingopsætning er uændret.
+- Hverdagsbånd er dæmpet yderligere cirka 10 dB i baggrunden i forhold til dev.22. Hovedsignal, morserytme og let fading er bevaret.
+- Contest-skyderen regulerer antal og styrke: 0 % = ingen; 1–33 % = én; 34–66 % = to; 67–100 % = tre nabostationer. Den aktuelle tæller vises på alle ti sprog.
+- Ændringer slår igennem under afspilning med bløde overgange og uden genstart af CW-teksten. Contest har også en roligere støjbaggrund.
+- 524 regressionstest, faktisk Windows-opstart og kontrol af den levende skyder i browseren består. Mobil-/tabletvisning er kontrolleret på alle ti sprog.
+- Kompakt øvelsesmarkering fra dev.22 bevares. Web/Windows/GitHub-paritet er kontrolleret; Gratis Beta og manuel hybridopdatering fortsætter.
+
 ## 0.25-dev.22 – tydeligere CW og kompakt træningspanel – 1. januar 2027
 
 - Hverdagsbånd har cirka en tredjedel mindre baggrundsstøj (målt 3,1–3,5 dB), med samme CW-niveau, timing og lette fading. Rent signal, Aurora og Contest er uændrede.
