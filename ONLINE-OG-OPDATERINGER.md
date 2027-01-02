@@ -1,16 +1,16 @@
 # Online og opdateringer
 
-## Hybridtest 0.25-dev.16
+## Hybridtest 0.25-dev.24
 
-[Hent Windows-testen](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.16). Pak hele ZIP-filen ud og start **app/CW-Studio.exe**. Luk den normale app først.
+[Hent Windows-testen](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.24). Pak hele ZIP-filen ud og start **app/CW-Studio.exe**. Luk den normale app først.
 
-Hybridtesten og [webtesten](https://cw-studio-test-oz5led.vercel.app/) bruger samme bekræftede CW Studio-konto. Webtesten er Vercel-adgangsbeskyttet; registrering, mailbekræftelse og reset er fortsat under afprøvning. Der er ikke bestilt et betalt abonnement til brugeren.
+Hybridtesten og [webappen](https://app.cwstart.app/) bruger samme bekræftede CW Start-konto. Webappen er offentligt tilgængelig med gratis konto; registrering, mailbekræftelse og reset er fortsat under afprøvning. Der er ikke bestilt et betalt abonnement til brugeren.
 
 Træningsindstillinger, historik, resultater, fejlstatistik og Koch-progression synkroniseres. Modtagelse tjekkes normalt hvert 15. sekund i åbne/synlige vinduer samt ved fokus, genoprettet internet og ny træningsstart. Status, sidste synkronisering og en Synkroniser nu-knap findes i appen. Under aktiv CW anvendes timingændringer efter pause eller afslutning. Offline-resultater gemmes lokalt og forsøges igen ved forbindelse. Hardwareindstillinger kan være forskellige på hver enhed. Første login kræver internet og en bekræftet konto. Windows-login beskyttes under den aktuelle Windows-bruger med DPAPI.
 
-Appen sender højst én onlinekontakt i minuttet fra et synligt, indlogget vindue. Online betyder kontakt inden for de seneste to minutter. Call/brugernavn og navn vises for andre indloggede brugere. Mail og træningsstatistik vises kun for brugeren selv og den autoriserede ejer. Onlinepolitikken skal være accepteret og synkroniseret før synlig kontakt.
+Appen sender højst én onlinekontakt i minuttet fra et synligt, indlogget vindue. Online betyder kontakt inden for de seneste to minutter. Call/brugernavn og navn vises kun for andre indloggede brugere, hvis brugeren aktivt har valgt frivillig onlinevisning. Mail og træningsstatistik vises kun for brugeren selv og den autoriserede ejer. Til-/fravalg registreres serverbaseret med dato og dokumentsversion. Et fravalg gælder også over for gamle klienter og stopper ikke træning eller synkronisering.
 
-[Ejerpanel](https://cw-studio-test-oz5led.vercel.app/api/admin): konti, mail-/loginstatus, onlineaktivitet, træningsstatistik, versioner og feedback. Adgang kræver den særskilt autoriserede CW Studio-ejerkonto. Det er ikke tilstrækkeligt at skrive ejerens call.
+[Ejerpanel](https://cw-studio-test-oz5led.vercel.app/api/admin): konti, mail-/loginstatus, onlineaktivitet, træningsstatistik, versioner og feedback. Adgang kræver den særskilt autoriserede CW Start-ejerkonto. Det er ikke tilstrækkeligt at skrive ejerens call.
 
 Den nye test sender ikke en fælles OpenAI-nøgle og bruger ingen AI. Den er adskilt fra ChatGPT-forbindelsen i 0.24.
 
@@ -22,7 +22,7 @@ Den nye test sender ikke en fælles OpenAI-nøgle og bruger ingen AI. Den er ads
 
 **Stabil Windows 0.24:** Den eksisterende installerede udgave kontrollerer GitHub efter seneste stabile udgivelse. En nyere, godkendt installer kan hentes og installeres ved lukning. Programmet kontrollerer opdateringssignatur, version, filstørrelse og SHA-256 før installation. Kun pakker signeret med den korrekte private nøgle accepteres.
 
-0.25-dev.16 er en prerelease og publiceres uden nyt cw-studio-update.json. 0.24-brugere overføres derfor ikke automatisk til en test med nyt kontosystem og separat datalagring. En sådan overgang kræver først testet migration og opdateringsforløb.
+0.25-dev.24 er en prerelease og publiceres uden nyt cw-studio-update.json. 0.24-brugere overføres derfor ikke automatisk til en test med nyt kontosystem og separat datalagring. En sådan overgang kræver først testet migration og opdateringsforløb.
 
 ## Den tidligere tjeneste
 
