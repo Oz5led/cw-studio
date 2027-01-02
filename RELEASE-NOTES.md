@@ -1,5 +1,14 @@
 # Versionshistorik
 
+## 0.25-dev.24 – privatliv og dokumenteret accept – 2. januar 2027
+
+- Versionerede danske og engelske privatlivs- og betadokumenter; handelsbetingelser er tydeligt markeret som udkast til senere salg.
+- Supabase registrerer konto, serverdato, version, dokumentsprog og indholdshash. Registreringen skelner mellem accepterede vilkår og modtaget privatlivsinformation.
+- Frivillig onlinevisning med særskilt til-/fravalg. Ældre klienters profilflag kan ikke tilsidesætte et fravalg. Træning og synkronisering fortsætter.
+- Ejeradministrationen viser acceptkvitteringer og privatlivsvalg. Ingen kvitteringer er konstrueret for tidligere brugere.
+- 529 regressionstest, live PostgreSQL-test i rollback-transaktion og faktisk Windows-opstart består. Registrering og dokumenter er visuelt kontrolleret på mobil/desktop og i lyst/mørkt tema. Kontroltekster på alle ti sprog; dokumenterne er DA/EN.
+- Web, Windows og GitHub er kontrolleret med samme version, kodeidentitet og filkontrolsum. Gratis Beta, testbetaling og manuel hybridopdatering fortsætter. En juridisk fagpersons godkendelse og endelige sælger-/databehandlerforhold mangler før kommerciel lancering.
+
 ## 0.25-dev.23 – roligere bånd og justerbar Contest – 1. januar 2027
 
 - Kaffeikon og henvisninger til det er fjernet fra træneren. GitHubs fundingopsætning er uændret.
