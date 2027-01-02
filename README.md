@@ -2,19 +2,21 @@
 
 CW-træning til **modtagelse (RX) og sending (TX)** på Windows og som webtest.
 
-## Nyeste testudgave: 0.25-dev.24
+## Nyeste testudgave: 0.25-dev.25
 
-**[Hent Windows-testen 0.25-dev.24](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.24)** · [Stabil Windows 0.24](https://github.com/Oz5led/cw-studio/releases/tag/v0.24)
+**[Hent Windows-testen 0.25-dev.25](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.25)** · [Stabil Windows 0.24](https://github.com/Oz5led/cw-studio/releases/tag/v0.24)
+
+Nyt: **prosigns i Q-grupperne**, flere CW-forkortelser og lejlighedsvise, selvrettede sendefejl med otte prikker i ragchew. Gennemgået mod IARU/ITU; 539 regressionstest og Windows-opstart består.
 
 Den nye udgave er en **separat hybridtest**, ikke en automatisk opgradering af 0.24.
 
-1. Hent **CW-Studio-0.25-dev.24-Windows-test.zip** på udgivelsessiden.
+1. Hent **CW-Studio-0.25-dev.25-Windows-test.zip** på udgivelsessiden.
 2. Pak hele filen ud, og luk den almindelige CW Start.
 3. Start **app/CW-Studio.exe**. Kræver Windows 10/11, 64 bit, Microsoft Edge og en bekræftet CW Start-testkonto.
 
 Vælg Dansk, Deutsch, English, Español, Français, Italiano, Português, Polski, 日本語 eller 中文（简体） øverst. [Webappen](https://app.cwstart.app/) bruger samme konto og synkronisering. Kontotilmelding og mails er under afprøvning. Du skal ikke købe Vercel eller indtaste betalingskort for at træne.
 
-**Nyt i dev.24:** Privatlivspolitik og brugsvilkår med daterede, versionerede Supabase-kvitteringer. Frivillig onlinevisning, ejerens acceptoversigt og handelsbetingelser som udkast. Brugerfladetekster på ti sprog; selve dokumenterne på dansk og engelsk. 529 regressionstest, Windows-opstart og mobil-/desktopkontrol er bestået. Ingen historisk accept er konstrueret. Beta forbliver gratis og betaling kun test; uafhængig juridisk godkendelse er ikke udført.
+**Nyt i dev.24:** Privatlivspolitik og brugsvilkår med daterede, versionerede Supabase-kvitteringer. Frivillig onlinevisning, ejerens acceptoversigt og handelsbetingelser som udkast. Brugerfladetekster på ti sprog; selve dokumenterne på dansk og engelsk. 539 regressionstest, Windows-opstart og mobil-/desktopkontrol er bestået. Ingen historisk accept er konstrueret. Beta forbliver gratis og betaling kun test; uafhængig juridisk godkendelse er ikke udført.
 
 **Bevaret fra dev.23:** Kaffeikonet er fjernet fra træneren. Hverdagsbånd har markant mindre støj, og Contest-skyderen regulerer nu både antal og styrke på 0–3 nabostationer under afspilning. 524 regressionstest og Windows-opstart er bestået.
 
@@ -57,7 +59,7 @@ Onlinevisning er frivillig og er slået fra, indtil brugeren selv vælger den. M
 
 ## English – preview
 
-Download the **0.25-dev.24 Windows test ZIP**, extract the entire archive and run **app/CW-Studio.exe**. Close the regular CW Start first. A confirmed CW Start test account is required; email-code confirmation and password reset are being tested with Brevo.
+Download the **0.25-dev.25 Windows test ZIP**, extract the entire archive and run **app/CW-Studio.exe**. Close the regular CW Start first. A confirmed CW Start test account is required; email-code confirmation and password reset are being tested with Brevo.
 
 Ten interface languages, including Polish, Japanese (international CW/romaji) and Simplified Chinese (Mandarin pinyin), local RX/TX, Koch and group practice, 40 WPM, on-screen straight key/paddle, keyboard arrows, worldwide QSO identities, sync and offline results. Physical keys use a suitable Arduino/VBand interface. The preview uses no AI, keeps 0.24 data separate and does not replace or auto-update the stable installation.
 
