@@ -1,8 +1,8 @@
 # Online og opdateringer
 
-## Hybridtest 0.25-dev.24
+## Hybridtest 0.25-dev.25
 
-[Hent Windows-testen](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.24). Pak hele ZIP-filen ud og start **app/CW-Studio.exe**. Luk den normale app først.
+[Hent Windows-testen](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.25). Pak hele ZIP-filen ud og start **app/CW-Studio.exe**. Luk den normale app først.
 
 Hybridtesten og [webappen](https://app.cwstart.app/) bruger samme bekræftede CW Start-konto. Webappen er offentligt tilgængelig med gratis konto; registrering, mailbekræftelse og reset er fortsat under afprøvning. Der er ikke bestilt et betalt abonnement til brugeren.
 
@@ -22,7 +22,7 @@ Den nye test sender ikke en fælles OpenAI-nøgle og bruger ingen AI. Den er ads
 
 **Stabil Windows 0.24:** Den eksisterende installerede udgave kontrollerer GitHub efter seneste stabile udgivelse. En nyere, godkendt installer kan hentes og installeres ved lukning. Programmet kontrollerer opdateringssignatur, version, filstørrelse og SHA-256 før installation. Kun pakker signeret med den korrekte private nøgle accepteres.
 
-0.25-dev.24 er en prerelease og publiceres uden nyt cw-studio-update.json. 0.24-brugere overføres derfor ikke automatisk til en test med nyt kontosystem og separat datalagring. En sådan overgang kræver først testet migration og opdateringsforløb.
+0.25-dev.25 er en prerelease og publiceres uden nyt cw-studio-update.json. 0.24-brugere overføres derfor ikke automatisk til en test med nyt kontosystem og separat datalagring. En sådan overgang kræver først testet migration og opdateringsforløb.
 
 ## Den tidligere tjeneste
 
