@@ -1,5 +1,14 @@
 # Versionshistorik
 
+## 0.25-dev.25 – prosigns og realistisk ragchew – 2. januar 2027
+
+- Q-grupperne omfatter nu også AR, AS, BT, HH, KN, SK, KA, BK og K som lytte-/skriveøvelse. Prosigns sendes sammenhængende; KN og startsignalet har hver sit korrekte mønster.
+- Ragchew kan lejlighedsvis indeholde ét forkert ord, otte sammenhængende prikker og det korrekte ord. Stationens kaldesignal, RST, navn, QTH, spørgsmål og afslutninger beskyttes.
+- Udvidet bank med gængse CW-forkortelser og QSX. Editorens kontrol accepterer prosigns med/uden vinkelparenteser samt HH/otte prikker og BT/=.
+- QSL?, QRV?, QRL? og QRU? får relevante svar, mens samtalen fortsætter. Tidligere fejlkorrektion og den begrænsede gentagelse af ubesvarede felter bevares.
+- Vejledning på alle ti sprog; sprogskift, mobilvisning og hurtigtjek kontrolleret. Ingen ændringer i synkronisering, konto, hardware eller CW-tempo.
+- Alle 539 regressionstest, faktisk Windows-opstart og versionskontrol mellem den publicerede webudgave og Windows-pakken består. Fortsat gratis beta, betaling kun i test, hybrid-Windows opdateres manuelt, og udviklingskilden forbliver privat.
+
 ## 0.25-dev.24 – privatliv og dokumenteret accept – 2. januar 2027
 
 - Versionerede danske og engelske privatlivs- og betadokumenter; handelsbetingelser er tydeligt markeret som udkast til senere salg.
