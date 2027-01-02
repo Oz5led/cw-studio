@@ -1,6 +1,6 @@
 # Versioner og fælles brugerdata
 
-Aktuel hybridversion: **0.25-dev.24**. [Hent Windows-testen](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.24) · [Webapp](https://app.cwstart.app/).
+Aktuel hybridversion: **0.25-dev.25**. [Hent Windows-testen](https://github.com/Oz5led/cw-studio/releases/tag/v0.25-dev.25) · [Webapp](https://app.cwstart.app/).
 
 Begge bygger på samme CW-kerne, samme versionsnummer og samme Supabase-projekt. RELEASE.json indeholder den godkendte versions metadata og Windows-pakkens størrelse og kontrolsum. Ejerpanelet kontrollerer online- og GitHub-versionen. Et fælles bygge-/kontrolforløb stopper ved forskellig version, kodeidentitet, database eller Windows-pakke. Remote publicering håndteres fortsat som en kontrolleret udgivelse; dette er ikke en ny ubemandet CI-tjeneste.
 
